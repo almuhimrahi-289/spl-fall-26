@@ -5,15 +5,16 @@ Welcome to my programming practice repository!
 
 ## Student Information
 
-- **Name:**
-- **Student ID:**
-- **Section:**
+- **Name:Al Muhim Rahi
+- **Student ID:0112620289
+- **Section:o
 - **Course:** CSE 1112
 - **Course Title:** Structured Programming Language Laboratory
-- **Trimester:**
-- **Instructor:**
+- **Trimester:Fall-263
+- **Instructor:Hamudi Hasan Sonet
 
 ## About This Repository
+
 
 This repository documents my 12-week
 programming journey in C.
