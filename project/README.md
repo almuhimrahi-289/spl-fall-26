@@ -12,7 +12,7 @@ The purpose of this project is to apply the C programming concepts learned throu
 
 | Information | Details |
 |---|---|
-| Student Name | |
+| Student Name |AL MUHIM RAHI |
 | Student ID | |
 | Section | |
 | GitHub Username | |
